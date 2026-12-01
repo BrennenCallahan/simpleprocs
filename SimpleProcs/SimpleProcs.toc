@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Simple Procs
+## Notes: Flashes a spell's icon when it becomes available. Type /simpleprocs for settings.
+## Version: 1.0.0
+## SavedVariables: SimpleProcsDB
+## SavedVariablesPerCharacter: SimpleProcsCharDB
+
+Core.lua
+Spells.lua
+Flash.lua
+Detection.lua
+Options.lua
